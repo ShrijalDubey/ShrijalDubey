@@ -62,20 +62,21 @@ I don't want to just build another CRUD app — **I want to understand how the s
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 [EduRisk](https://github.com/ShrijalDubey/EduRisk)
-**AI-Powered Student Performance & Risk Prediction**
+### 🧭 [GSoC Buddy](https://github.com/ShrijalDubey/GSoC_Buddy)
+**Find Beginner-Friendly Open-Source Issues & Explore GSoC Organizations**
 
-A full-stack academic intelligence platform for managing student records and predicting academic risk.
+A full-stack tool that helps new contributors find beginner-friendly open-source issues, pinpoint the source files to edit, and explore 11 years of Google Summer of Code mentoring organizations — with zero login.
 
-- 🔐 JWT authentication
-- 👨‍🎓 Student & course management
-- 📊 Attendance & assessment analytics
-- 📈 Academic dashboards
-- 🤖 ML-based risk prediction
+- 🔎 Browse 519 GSoC organizations across 11 editions (2016–2026)
+- 🐙 Ingests all open issues from any public GitHub repo
+- 📍 Issue-to-file localization (BM25 + import graph)
+- 🎯 Difficulty & first-PR confidence scoring
+- 🤖 Optional AI explanations (Groq)
+- 💾 Account-free profile & claims saved in the browser
 
-**Model:** Logistic Regression + StandardScaler, trained on attendance, marks, assignment completion, GPA, failed subjects, internal marks & study hours.
+**Evaluation:** 96% difficulty-classifier accuracy (48/50 gold issues) and 93.3% Hit@3 for issue-to-file mapping (28/30).
 
-`React` `FastAPI` `PostgreSQL` `SQLAlchemy` `scikit-learn`
+`React` `FastAPI` `PostgreSQL` `SQLAlchemy` `BM25`
 
 </td>
 <td width="50%" valign="top">
@@ -108,10 +109,10 @@ An AI-driven agriculture system built for **Smart India Hackathon 2026.**
 | | |
 |:---:|:---|
 | **Languages** | <img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vite" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vite,bootstrap,streamlit" /> |
 | **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" /> |
-| **AI / ML** | <img src="https://skillicons.dev/icons?i=python,pytorch" /> |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=python,sklearn,matplotlib" /> |
 | **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman" /> |
 
 </div>
